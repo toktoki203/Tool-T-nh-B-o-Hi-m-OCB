@@ -1,0 +1,8 @@
+{
+  "name": "Tích lũy sinh lời",
+  "description": "An tâm nhân đôi - Bảng minh họa phí - quyền lợi, ưu đãi tiền gửi và bảo hiểm sức khỏe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
